@@ -1,0 +1,893 @@
+Roles for SKITTY: [:NONE]
+=====> Nature for Skitty: Modest
+
+================================================================
+
+[Started battle] Single trainer battle (1 trainer(s) vs. 1 trainer(s))
+"You are challenged by Beauty Bridget!"
+"Beauty Bridget sent out Skitty!"
+"Go! Chimecho!"
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+===== Round 1 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): -1
+     Checking flags...
+     No flags found.
+     Setting flags...
+     Offensive Move Count: 2
+     Priority Move Count: 0
+     Chimecho (0) has been assigned No Priority flag
+     End flag assignment.
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *  33.3% to use Sing (target 0): score 5
+   *  33.3% to use Attract (target 0): score 5
+   *   0.0% to use Disarming Voice: score 0
+   *  33.3% to use Fury Swipes (target 0): score 5
+   => will use Fury Swipes (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Fury Swipes
+"The opposing Skitty used Fury Swipes!"
+[HP change] Chimecho lost 6 HP (49 -> 43)
+[HP change] Chimecho lost 5 HP (43 -> 38)
+[HP change] Chimecho lost 6 HP (38 -> 32)
+[HP change] Chimecho lost 6 HP (32 -> 26)
+[HP change] Chimecho lost 5 HP (26 -> 21)
+"Hit 5 times!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho used Confusion!"
+[HP change] The opposing Skitty lost 19 HP (51 -> 32)
+
+[End of round 1]
+
+===== Round 2 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): -1
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *  33.3% to use Sing (target 0): score 5
+   *  33.3% to use Attract (target 0): score 5
+   *   0.0% to use Disarming Voice: score 0
+   *  33.3% to use Fury Swipes (target 0): score 5
+   => will use Attract (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Attract
+"The opposing Skitty used Attract!"
+"Chimecho fell in love!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho used Confusion!"
+[HP change] The opposing Skitty lost 20 HP (32 -> 12)
+
+[End of round 2]
+
+===== Round 3 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): 2
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     - 3 because this will be pointless
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     move will not affect Chimecho (0)
+     -  4: move will fail
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *   0.0% to use Sing (target 0): score 0
+   *   0.0% to use Attract (target 0): score 0
+   *   0.0% to use Disarming Voice: score 0
+   * 100.0% to use Fury Swipes (target 0): score 5
+   => will use Fury Swipes (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Fury Swipes
+"The opposing Skitty used Fury Swipes!"
+[HP change] Chimecho lost 6 HP (21 -> 15)
+[HP change] Chimecho lost 6 HP (15 -> 9)
+[HP change] Chimecho lost 5 HP (9 -> 4)
+[HP change] Chimecho lost 4 HP (4 -> 0)
+"Chimecho fainted!"
+"Hit 4 times!"
+
+===== Player lost =====
+
+"You have no more Pokémon that can fight!"
+"You lost against Beauty Bridget!"
+"You gave $120 to the winner..."
+"You blacked out!"
+
+================================================================
+
+[Started battle] Single wild battle (1 trainer(s) vs. 1 wild Pokémon)
+"Oh! A wild Baxcalibur appeared!"
+"Go! Chimecho!"
+[Round order] Chimecho (0), the wild Baxcalibur (1)
+
+===== Round 1 =====
+
+"You got away safely!"
+Roles for SKITTY: [:NONE]
+=====> Nature for Skitty: Modest
+
+================================================================
+
+[Started battle] Single trainer battle (1 trainer(s) vs. 1 trainer(s))
+"You are challenged by Beauty Bridget!"
+"Beauty Bridget sent out Skitty!"
+"Go! Chimecho!"
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+===== Round 1 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): -1
+     Checking flags...
+     No flags found.
+     Setting flags...
+     Offensive Move Count: 2
+     Priority Move Count: 0
+     Chimecho (0) has been assigned No Priority flag
+     End flag assignment.
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *  33.3% to use Sing (target 0): score 5
+   *  33.3% to use Attract (target 0): score 5
+   *   0.0% to use Disarming Voice: score 0
+   *  33.3% to use Fury Swipes (target 0): score 5
+   => will use Sing (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+"Chimecho's Chimechite is reacting to Tyler's Mega Ring!"
+"Chimecho has Mega Evolved into Mega Chimecho!"
+[Use move] The opposing Skitty (1) used Sing
+"The opposing Skitty used Sing!"
+[Move failed] Failed pbAccuracyCheck
+"The opposing Skitty's attack missed!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho used Confusion!"
+[HP change] The opposing Skitty lost 27 HP (51 -> 24)
+
+[End of round 1]
+
+===== Round 2 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): 2
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     - 3 because this will be pointless
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     - 3 because this will be pointless
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *   0.0% to use Sing (target 0): score 0
+   *   0.0% to use Attract (target 0): score 0
+   *   0.0% to use Disarming Voice: score 0
+   * 100.0% to use Fury Swipes (target 0): score 5
+   => will use Fury Swipes (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Fury Swipes
+"The opposing Skitty used Fury Swipes!"
+[HP change] Chimecho lost 3 HP (49 -> 46)
+"A critical hit!"
+[HP change] Chimecho lost 2 HP (46 -> 44)
+"It's not very effective..."
+"Hit 2 times!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho used Confusion!"
+[HP change] The opposing Skitty lost 24 HP (24 -> 0)
+"The opposing Skitty fainted!"
+
+**Exception: uninitialized constant Settings::DISABLE_EVS
+[Customizable Level Cap] Main.rb:497:in `pbGainEVsOne'
+Section150:38:in `block (2 levels) in pbGainExp'
+Section148:411:in `block in eachInTeam'
+Section148:411:in `each'
+Section148:411:in `each_with_index'
+Section148:411:in `eachInTeam'
+Section150:35:in `block in pbGainExp'
+Section150:13:in `each'
+Section150:13:in `pbGainExp'
+Section167:514:in `pbUseMove'
+[Elite Battle: DX] Scripted Battles.rb:65:in `pbUseMove'
+Section167:51:in `block in pbProcessTurn'
+Section013:6:in `logonerr'
+Section167:51:in `pbProcessTurn'
+Section157:128:in `block (2 levels) in pbAttackPhaseMoves'
+Section157:124:in `each'
+Section157:124:in `block in pbAttackPhaseMoves'
+Section157:110:in `loop'
+Section157:110:in `pbAttackPhaseMoves'
+Section157:200:in `pbAttackPhase'
+[Elite Battle: DX] Battle Core.rb:178:in `pbAttackPhase'
+Section149:339:in `block (2 levels) in pbBattleLoop'
+Section013:6:in `logonerr'
+Section149:339:in `block in pbBattleLoop'
+Section149:324:in `loop'
+Section149:324:in `pbBattleLoop'
+[Elite Battle: DX] Battle Core.rb:117:in `pbBattleLoop'
+[Generation 9 Pack] [003] Weather and Status.rb:98:in `pbStartBattleCore'
+Section149:271:in `pbStartBattle'
+Section257:521:in `block (2 levels) in start_core'
+[Elite Battle: DX] Scene Battle.rb:440:in `pbSceneStandby'
+Section257:521:in `block in start_core'
+[Elite Battle: DX] Entry Animations Main.rb:169:in `pbBattleAnimation'
+Section257:520:in `start_core'
+Section257:486:in `start'
+(eval):1:in `execute_script'
+Section034:138:in `eval'
+Section034:138:in `execute_script'
+Section035:434:in `command_111'
+Section035:29:in `execute_command'
+Section034:130:in `block in update'
+Section034:86:in `loop'
+Section034:86:in `update'
+Section033:167:in `block in update'
+Section033:166:in `loop'
+Section033:166:in `update'
+Section033:238:in `block in main'
+Section033:235:in `loop'
+Section033:235:in `main'
+Section402:35:in `mainFunctionDebug'
+Section402:18:in `block in mainFunction'
+Section015:80:in `pbCriticalCode'
+Section402:18:in `mainFunction'
+Section402:45:in `block in <main>'
+Section402:44:in `loop'
+Section402:44:in `<main>'
+-e:in `eval'
+
+
+Roles for SKITTY: [:NONE]
+=====> Nature for Skitty: Modest
+
+================================================================
+
+[Started battle] Single trainer battle (1 trainer(s) vs. 1 trainer(s))
+"You are challenged by Beauty Bridget!"
+"Beauty Bridget sent out Skitty!"
+"Go! Chimecho!"
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+===== Round 1 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): -1
+     Checking flags...
+     No flags found.
+     Setting flags...
+     Offensive Move Count: 2
+     Priority Move Count: 0
+     Chimecho (0) has been assigned No Priority flag
+     End flag assignment.
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *  33.3% to use Sing (target 0): score 5
+   *  33.3% to use Attract (target 0): score 5
+   *   0.0% to use Disarming Voice: score 0
+   *  33.3% to use Fury Swipes (target 0): score 5
+   => will use Attract (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+"Chimecho's Chimechite is reacting to Tyler's Mega Ring!"
+"Chimecho has Mega Evolved into Mega Chimecho!"
+[Use move] The opposing Skitty (1) used Attract
+"The opposing Skitty used Attract!"
+"Chimecho fell in love!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho is immobilized by love!"
+[Move failed] Chimecho is immobilized by love
+
+[End of round 1]
+
+===== Round 2 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): -1
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     move will not affect Chimecho (0)
+     -  4: move will fail
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *  50.0% to use Sing (target 0): score 5
+   *   0.0% to use Attract (target 0): score 0
+   *   0.0% to use Disarming Voice: score 0
+   *  50.0% to use Fury Swipes (target 0): score 5
+   => will use Fury Swipes (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Fury Swipes
+"The opposing Skitty used Fury Swipes!"
+[Move failed] Failed pbAccuracyCheck
+"The opposing Skitty's attack missed!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho is immobilized by love!"
+[Move failed] Chimecho is immobilized by love
+
+[End of round 2]
+
+===== Round 3 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): -1
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     move will not affect Chimecho (0)
+     -  4: move will fail
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *  50.0% to use Sing (target 0): score 5
+   *   0.0% to use Attract (target 0): score 0
+   *   0.0% to use Disarming Voice: score 0
+   *  50.0% to use Fury Swipes (target 0): score 5
+   => will use Fury Swipes (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Fury Swipes
+"The opposing Skitty used Fury Swipes!"
+[HP change] Chimecho lost 2 HP (49 -> 47)
+[HP change] Chimecho lost 2 HP (47 -> 45)
+[HP change] Chimecho lost 2 HP (45 -> 43)
+"It's not very effective..."
+"Hit 3 times!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho used Confusion!"
+[HP change] The opposing Skitty lost 28 HP (51 -> 23)
+
+[End of round 3]
+
+===== Round 4 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): 2
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     - 3 because this will be pointless
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     move will not affect Chimecho (0)
+     -  4: move will fail
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *   0.0% to use Sing (target 0): score 0
+   *   0.0% to use Attract (target 0): score 0
+   *   0.0% to use Disarming Voice: score 0
+   * 100.0% to use Fury Swipes (target 0): score 5
+   => will use Fury Swipes (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Fury Swipes
+"The opposing Skitty used Fury Swipes!"
+[HP change] Chimecho lost 2 HP (43 -> 41)
+[HP change] Chimecho lost 2 HP (41 -> 39)
+"It's not very effective..."
+"Hit 2 times!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho is immobilized by love!"
+[Move failed] Chimecho is immobilized by love
+
+[End of round 4]
+
+===== Round 5 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): 2
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     - 3 because this will be pointless
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     move will not affect Chimecho (0)
+     -  4: move will fail
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *   0.0% to use Sing (target 0): score 0
+   *   0.0% to use Attract (target 0): score 0
+   *   0.0% to use Disarming Voice: score 0
+   * 100.0% to use Fury Swipes (target 0): score 5
+   => will use Fury Swipes (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Fury Swipes
+"The opposing Skitty used Fury Swipes!"
+[HP change] Chimecho lost 2 HP (39 -> 37)
+[HP change] Chimecho lost 2 HP (37 -> 35)
+"It's not very effective..."
+"Hit 2 times!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho used Confusion!"
+[HP change] The opposing Skitty lost 23 HP (23 -> 0)
+"The opposing Skitty fainted!"
+
+===== Player won =====
+
+"You defeated Beauty Bridget!"
+"My Skitty!"
+
+"You got $1,008 for winning!"
+Roles for SKITTY: [:NONE]
+=====> Nature for Skitty: Modest
+
+================================================================
+
+[Started battle] Single trainer battle (1 trainer(s) vs. 1 trainer(s))
+"You are challenged by Beauty Bridget!"
+"Beauty Bridget sent out Skitty!"
+"Go! Chimecho!"
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+===== Round 1 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): -1
+     Checking flags...
+     No flags found.
+     Setting flags...
+     Offensive Move Count: 2
+     Priority Move Count: 0
+     Chimecho (0) has been assigned No Priority flag
+     End flag assignment.
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *  33.3% to use Sing (target 0): score 5
+   *  33.3% to use Attract (target 0): score 5
+   *   0.0% to use Disarming Voice: score 0
+   *  33.3% to use Fury Swipes (target 0): score 5
+   => will use Attract (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+"Chimecho's Chimechite is reacting to Tyler's Mega Ring!"
+"Chimecho has Mega Evolved into Mega Chimecho!"
+[Use move] The opposing Skitty (1) used Attract
+"The opposing Skitty used Attract!"
+"Chimecho fell in love!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho used Confusion!"
+[HP change] The opposing Skitty lost 25 HP (51 -> 26)
+"The opposing Skitty became confused!"
+[Lingering effect] The opposing Skitty's confusion count is 3
+
+[End of round 1]
+
+===== Round 2 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): -1
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     - 3 because this will be pointless
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     move will not affect Chimecho (0)
+     -  4: move will fail
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *   0.0% to use Sing (target 0): score 0
+   *   0.0% to use Attract (target 0): score 0
+   *   0.0% to use Disarming Voice: score 0
+   * 100.0% to use Fury Swipes (target 0): score 5
+   => will use Fury Swipes (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Fury Swipes
+"The opposing Skitty is confused!"
+"The opposing Skitty used Fury Swipes!"
+[HP change] Chimecho lost 2 HP (49 -> 47)
+[HP change] Chimecho lost 2 HP (47 -> 45)
+"It's not very effective..."
+"Hit 2 times!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho used Confusion!"
+[HP change] The opposing Skitty lost 26 HP (26 -> 0)
+"The opposing Skitty fainted!"
+
+===== Player won =====
+
+"You defeated Beauty Bridget!"
+"My Skitty!"
+
+"You got $1,008 for winning!"
+
+================================================================
+
+[Started battle] Single wild battle (1 trainer(s) vs. 1 wild Pokémon)
+"Oh! A wild Rattata appeared!"
+"Go! Chimecho!"
+[Round order] Chimecho (0), the wild Rattata (1)
+
+===== Round 1 =====
+
+"You got away safely!"
+Roles for SKITTY: [:NONE]
+=====> Nature for Skitty: Modest
+
+================================================================
+
+[Started battle] Single trainer battle (1 trainer(s) vs. 1 trainer(s))
+"You are challenged by Beauty Bridget!"
+"Beauty Bridget sent out Skitty!"
+"Go! Chimecho!"
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+===== Round 1 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): -1
+     Checking flags...
+     No flags found.
+     Setting flags...
+     Offensive Move Count: 2
+     Priority Move Count: 0
+     Chimecho (0) has been assigned No Priority flag
+     End flag assignment.
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *  33.3% to use Sing (target 0): score 5
+   *  33.3% to use Attract (target 0): score 5
+   *   0.0% to use Disarming Voice: score 0
+   *  33.3% to use Fury Swipes (target 0): score 5
+   => will use Attract (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+"Chimecho's Chimechite is reacting to Tyler's Mega Ring!"
+"Chimecho has Mega Evolved into Mega Chimecho!"
+[Use move] The opposing Skitty (1) used Attract
+"The opposing Skitty used Attract!"
+"Chimecho fell in love!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho is immobilized by love!"
+[Move failed] Chimecho is immobilized by love
+
+[End of round 1]
+
+===== Round 2 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): -1
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 1 to make equal to highest damaging move
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     move will not affect Chimecho (0)
+     -  4: move will fail
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *  50.0% to use Sing (target 0): score 5
+   *   0.0% to use Attract (target 0): score 0
+   *   0.0% to use Disarming Voice: score 0
+   *  50.0% to use Fury Swipes (target 0): score 5
+   => will use Sing (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Sing
+"The opposing Skitty used Sing!"
+[Move failed] Failed pbAccuracyCheck
+"The opposing Skitty's attack missed!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho used Confusion!"
+[HP change] The opposing Skitty lost 27 HP (51 -> 24)
+
+[End of round 2]
+
+===== Round 3 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): 2
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     - 3 because this will be pointless
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     move will not affect Chimecho (0)
+     -  4: move will fail
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *   0.0% to use Sing (target 0): score 0
+   *   0.0% to use Attract (target 0): score 0
+   *   0.0% to use Disarming Voice: score 0
+   * 100.0% to use Fury Swipes (target 0): score 5
+   => will use Fury Swipes (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Fury Swipes
+"The opposing Skitty used Fury Swipes!"
+[HP change] Chimecho lost 2 HP (49 -> 47)
+[HP change] Chimecho lost 2 HP (47 -> 45)
+[HP change] Chimecho lost 2 HP (45 -> 43)
+"It's not very effective..."
+"Hit 3 times!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho is immobilized by love!"
+[Move failed] Chimecho is immobilized by love
+
+[End of round 3]
+
+===== Round 4 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): 2
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     - 3 because this will be pointless
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     move will not affect Chimecho (0)
+     -  4: move will fail
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *   0.0% to use Sing (target 0): score 0
+   *   0.0% to use Attract (target 0): score 0
+   *   0.0% to use Disarming Voice: score 0
+   * 100.0% to use Fury Swipes (target 0): score 5
+   => will use Fury Swipes (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Fury Swipes
+"The opposing Skitty used Fury Swipes!"
+[HP change] Chimecho lost 2 HP (43 -> 41)
+[HP change] Chimecho lost 2 HP (41 -> 39)
+"It's not very effective..."
+"Hit 2 times!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho is immobilized by love!"
+[Move failed] Chimecho is immobilized by love
+
+[End of round 4]
+
+===== Round 5 =====
+
+Set up score for Chimecho (0): 0
+     Threat Score for Chimecho (0): 2
+     Checking flags...     Flags found.
+     End flag search
+[AI] Skitty (1) is considering using Sing (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     - 3 because this will be pointless
+[AI] Skitty (1) is considering using Attract (4) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     move will not affect Chimecho (0)
+     -  4: move will fail
+[AI] Skitty (1) is considering using Disarming Voice (1)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+[AI] Skitty (1) is considering using Fury Swipes (1) against Chimecho (0)...
+     Skitty (1)'s highest damaging move vs Chimecho: Fury Swipes
+     + 4 to prioritize highest damaging move
+[AI] Move choices for Skitty (1):
+   *   0.0% to use Sing (target 0): score 0
+   *   0.0% to use Attract (target 0): score 0
+   *   0.0% to use Disarming Voice: score 0
+   * 100.0% to use Fury Swipes (target 0): score 5
+   => will use Fury Swipes (target 0)
+
+[Round order] The opposing Skitty (1), Chimecho (0)
+
+[Use move] The opposing Skitty (1) used Fury Swipes
+"The opposing Skitty used Fury Swipes!"
+[HP change] Chimecho lost 2 HP (39 -> 37)
+[HP change] Chimecho lost 2 HP (37 -> 35)
+[HP change] Chimecho lost 2 HP (35 -> 33)
+[HP change] Chimecho lost 2 HP (33 -> 31)
+[HP change] Chimecho lost 2 HP (31 -> 29)
+"It's not very effective..."
+"Hit 5 times!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho is in love with the opposing Skitty!"
+"Chimecho used Confusion!"
+[HP change] The opposing Skitty lost 24 HP (24 -> 0)
+"The opposing Skitty fainted!"
+
+===== Player won =====
+
+"You defeated Beauty Bridget!"
+"My Skitty!"
+
+"You got $1,008 for winning!"
+
+================================================================
+
+[Started battle] Single wild battle (1 trainer(s) vs. 1 wild Pokémon)
+"Oh! A wild Rattata appeared!"
+"Go! Chimecho!"
+[Round order] Chimecho (0), the wild Rattata (1)
+
+===== Round 1 =====
+
+[AI] Threat assessment skipped for being a wild battle
+     Checking flags...
+     No flags found.
+     Setting flags...
+     Offensive Move Count: 2
+     Priority Move Count: 0
+     Chimecho (0) has been assigned No Priority flag
+     End flag assignment.
+[AI] Rattata (1) is considering using Tail Whip (4)...
+     Rattata (1)'s highest damaging move vs Chimecho: Bite
+[AI] Rattata (1) is considering using Quick Attack (1) against Chimecho (0)...
+     Rattata (1)'s highest damaging move vs Chimecho: Bite
+[AI] Rattata (1) is considering using Focus Energy (4)...
+[AI] Rattata (1) is considering using Bite (1) against Chimecho (0)...
+     Rattata (1)'s highest damaging move vs Chimecho: Bite
+[AI] Move choices for Rattata (1):
+   *  33.3% to use Tail Whip: score 4
+   *   0.0% to use Quick Attack (target 0): score 0
+   *  33.3% to use Focus Energy: score 4
+   *  33.3% to use Focus Energy: score 4
+   *   0.0% to use Bite (target 0): score 0
+   => will use Focus Energy
+
+[Round order] Chimecho (0), the wild Rattata (1)
+
+"Chimecho's Chimechite is reacting to Tyler's Mega Ring!"
+"Chimecho has Mega Evolved into Mega Chimecho!"
+[Use move] Chimecho (0) used Confusion
+"Chimecho used Confusion!"
+[HP change] The wild Rattata lost 27 HP (27 -> 0)
+"The wild Rattata fainted!"
+
+===== Player won =====
+
